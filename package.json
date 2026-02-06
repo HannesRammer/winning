@@ -1,7 +1,7 @@
 {
   "name": "winning",
   "version": "1.0.0",
-  "description": "a lottery with a system that aims to pay out as much to as many ppl as possible using paypal and crypto using standart tools",
+  "description": "a lottery with a system that aims to pay out as much to as many ppl as possible using paypal and crypto using standard tools",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",

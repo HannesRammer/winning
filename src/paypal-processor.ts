@@ -41,7 +41,7 @@ export class PayPalProcessor {
 
       return {
         success: true,
-        transactionId: `PAYPAL-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`
+        transactionId: `PAYPAL-${Date.now()}-${Math.random().toString(36).substring(2, 11)}`
       };
     } catch (error) {
       return {
