@@ -89,8 +89,10 @@ export class CryptoProcessor {
   private async simulateTransaction(address: string, amount: number): Promise<string> {
     return new Promise((resolve) => {
       setTimeout(() => {
-        // Generate a fake transaction hash
-        const txHash = `0x${Math.random().toString(16).substr(2, 64)}`;
+        // Generate a fake transaction hash (64 hex characters)
+        const txHash = `0x${Array.from({ length: 64 }, () => 
+          Math.floor(Math.random() * 16).toString(16)
+        ).join('')}`;
         resolve(txHash);
       }, 200);
     });
